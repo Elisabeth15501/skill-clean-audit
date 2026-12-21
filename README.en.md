@@ -52,7 +52,7 @@ Full interactive checklist: **[`assets/clean_code_checklist.en.html`](assets/cle
 ```
 skill-clean-audit/
 ├── SKILL.md                       # methodology + audit flow + output format + boundaries + compliance + quick start + language
-├── LICENSE                        # MIT (for open source; excluded from SkillHub / ClawHub publish packages)
+├── LICENSE                        # MITNC-1.0 (for open source; excluded from SkillHub / ClawHub publish packages)
 ├── README.md                      # Chinese README. NOTE: ClawHub publish package omits README.md
 ├── README.en.md                   # this file (English README)
 ├── CHANGELOG.md                   # version history
@@ -131,6 +131,6 @@ The *Boundary Statement* in SKILL.md names WorkBuddy's equivalent skills (e.g. `
 
 ## License / 许可证
 
-MIT © 2026
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) © 2026
 
-> **Multi-platform note / 多平台发布说明**: this repo (GitHub / SkillHub) is distributed under MIT; the ClawHub package defaults to **MIT-0** per platform policy (LICENSE excluded via `.clawhubignore`, `license` field stripped from frontmatter).
+> **Multi-platform note / 多平台发布说明**: this repo (GitHub) is distributed under MITNC-1.0; the ClawHub package defaults to **MIT-0** per platform policy (LICENSE excluded via `.clawhubignore`, `license` field stripped from frontmatter).

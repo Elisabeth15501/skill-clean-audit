@@ -65,7 +65,7 @@ Full interactive checklist: **[`assets/clean_code_checklist.html`](assets/clean_
 skill-clean-audit/
 ├── SKILL.md                       # 方法论 + 审计流程 + 输出格式 + 边界声明 + 合规声明 + 30秒上手 + 语言选择
 │                                   # methodology + audit flow + output format + boundaries + compliance + quick start + language
-├── LICENSE                        # MIT（开源用；不进 SkillHub / ClawHub 发布包）
+├── LICENSE                        # MITNC-1.0（开源用；不进 SkillHub / ClawHub 发布包）
 │                                   # MIT (for open source; excluded from SkillHub / ClawHub publish packages)
 ├── README.md                      # 本文件（中文）。注意：ClawHub 发布包不含 README.md
 │                                   # this file (Chinese). NOTE: ClawHub publish package omits README.md
@@ -161,7 +161,7 @@ The method is platform-agnostic — apply its two criteria + red/amber/green to 
 
 ## 许可证 / License
 
-MIT © 2026
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) © 2026
 
-> 多平台发布说明 / Multi-platform note: 本仓库（GitHub / SkillHub）以 MIT 分发；ClawHub 发布包按平台规则默认套用 **MIT-0**（由 `.clawhubignore` 排除 LICENSE 并剥离 frontmatter 的 `license` 字段）。
-> This repo (GitHub / SkillHub) is distributed under MIT; the ClawHub package defaults to **MIT-0** per platform policy (LICENSE excluded via `.clawhubignore`, `license` field stripped from frontmatter).
+> 多平台发布说明 / Multi-platform note: 本仓库（GitHub）以 MITNC-1.0 分发；ClawHub 发布包按平台规则默认套用 **MIT-0**（由 `.clawhubignore` 排除 LICENSE 并剥离 frontmatter 的 `license` 字段）。
+> This repo (GitHub) is distributed under MITNC-1.0; the ClawHub package defaults to **MIT-0** per platform policy (LICENSE excluded via `.clawhubignore`, `license` field stripped from frontmatter).
